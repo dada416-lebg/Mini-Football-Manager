@@ -1,0 +1,71 @@
+# Build artifacts
+build/
+*.class
+*.exe
+*.o
+*.dll
+*.so
+*.a
+*.lib
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.stackdump
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.aps
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.tmp_proj
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.log
+*.svclog
+*.scc
+
+# Package managers
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Data files (si générés automatiquement)
+# data/*.txt
+# data/*.csv
